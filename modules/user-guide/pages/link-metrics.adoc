@@ -28,8 +28,8 @@ Avg. Daily Play Time::
 The average amount of time spent per day in sessions which started from a click on this link per player who clicked. +
 _(Only available with SDK 4.3 and above.)_
 
-Return Value per Spender::
-Return Value per Spender is return value / return spenders.
+Click ARPPU::
+Click ARPPU (Average Revenue per Paying User) is return value / return spenders. A paying user is a return spender, counted once for each day they make a purchase.
 
 New Users::
 New Users is the count of players that Teak saw for the first time in a session attributed to the {channel}. Seeing a player for the first time means that Teak has never previously seen the game assigned player id for the game or the associated Facebook App Scoped ID if provided.

@@ -29,8 +29,8 @@ include::partial$return_value.adoc[]
 Return Spenders::
 include::partial$return_spenders.adoc[]
 
-Return Value per Spender::
-Return Value per Spender is Return Value / Return Spenders.
+Click ARPPU::
+Click ARPPU (Average Revenue per Paying User) is Return Value / Return Spenders. A paying user is a return spender, counted once for each day they make a purchase.
 
 Avg. Daily Play Time::
 The average amount of time spent per day in sessions which started from a click on this notification per player who clicked. +
